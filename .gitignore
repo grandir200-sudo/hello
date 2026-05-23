@@ -1,0 +1,6 @@
+.env
+poster.log
+__pycache__/
+*.pyc
+.venv/
+venv/
